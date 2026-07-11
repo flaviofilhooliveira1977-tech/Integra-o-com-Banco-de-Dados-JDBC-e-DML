@@ -1,0 +1,6 @@
+com\programa\controller\PessoaController.class
+com\programa\dao\PessoaDAO.class
+com\programa\Main.class
+com\programa\model\Pessoa.class
+com\programa\database\ConnectionFactory.class
+com\programa\view\PessoaView.class
